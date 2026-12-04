@@ -14,6 +14,20 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "21BCD07A2BF31BFF00369840"
+               BuildableName = "What Day? Watch.app"
+               BlueprintName = "What Day? Watch"
+               ReferencedContainer = "container:What Day? Watch.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "21BCD0802BF31BFF00369840"
                BuildableName = "What Day? Watch Watch App.app"
                BlueprintName = "What Day? Watch Watch App"
