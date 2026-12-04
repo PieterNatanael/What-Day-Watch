@@ -316,13 +316,6 @@ struct SettingsView: View {
                 infoRow("Dates", "1800 – 2300")
                 infoRow("Version", appVersion)
                 infoRow("Privacy", "No data collected")
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Made by")
-                        .font(.footnote)
-                        .foregroundColor(.secondary)
-                    Text("Pieter Yoshua Natanael")
-                        .font(.footnote)
-                }
             }
 
             Button(action: onClose) {
