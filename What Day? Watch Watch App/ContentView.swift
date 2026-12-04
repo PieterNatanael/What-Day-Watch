@@ -534,10 +534,12 @@ struct SettingsView: View {
                     .font(.footnote)
             }
 
-            Section(header: Text("About")) {
+            Section(header: Text("About"), footer: Text("Also at gogoodmood.com/apps")) {
                 infoRow("Dates", "1800 – 2300")
                 infoRow("Version", appVersion)
                 infoRow("Privacy", "No data collected")
+                linkRow("Privacy Policy", url: "https://gogoodmood.com/apps/en/what-day-watch/privacy/")
+                linkRow("Terms of Use", url: "https://gogoodmood.com/apps/en/what-day-watch/terms/")
             }
 
             Button(action: onClose) {
@@ -561,6 +563,23 @@ struct SettingsView: View {
                 Spacer()
                 if monthFirst == isMonthFirst {
                     Image(systemName: "checkmark")
+                        .foregroundColor(theme.color)
+                }
+            }
+        }
+    }
+
+    // Opens a page from gogoodmood.com in the watch's web viewer
+    @ViewBuilder
+    private func linkRow(_ title: String, url: String) -> some View {
+        if let destination = URL(string: url) {
+            Link(destination: destination) {
+                HStack {
+                    Text(title)
+                        .font(.footnote)
+                    Spacer()
+                    Image(systemName: "arrow.up.right")
+                        .font(.footnote)
                         .foregroundColor(theme.color)
                 }
             }
