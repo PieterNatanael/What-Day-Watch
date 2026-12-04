@@ -7,11 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		15445010A9210A0518C3D015 /* WhatDayComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0444D5A39B865707E009B7D /* WhatDayComplication.swift */; };
 		21BCD0822BF31BFF00369840 /* What Day? Watch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 21BCD0812BF31BFF00369840 /* What Day? Watch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		21BCD0872BF31BFF00369840 /* What_Day__WatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BCD0862BF31BFF00369840 /* What_Day__WatchApp.swift */; };
 		21BCD0892BF31BFF00369840 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BCD0882BF31BFF00369840 /* ContentView.swift */; };
 		21BCD08B2BF31C0000369840 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21BCD08A2BF31C0000369840 /* Assets.xcassets */; };
 		21BCD08E2BF31C0000369840 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21BCD08D2BF31C0000369840 /* Preview Assets.xcassets */; };
+		3BFF0CF11CB083561C8FFB04 /* SharedModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */; };
+		539C4C996E19DA74B7752FFD /* What Day? Complication.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9B525E5FC064BD1D1BDA06C1 /* What Day? Complication.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AFC9D2BDA24334EE2FC54237 /* SharedModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -21,6 +25,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 21BCD0802BF31BFF00369840;
 			remoteInfo = "What Day? Watch Watch App";
+		};
+		74176619D8A1BA0507DED27F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 21BCD0752BF31BFE00369840 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9B6F04680467E361CDD59D5;
+			remoteInfo = "What Day? Complication";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -36,19 +47,43 @@
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2960C44C3D57E3C83B2E9549 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				539C4C996E19DA74B7752FFD /* What Day? Complication.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		1EAE26F2620F8F6A2ACCC9B5 /* What Day? Complication.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = "What Day? Complication.entitlements"; sourceTree = "<group>"; };
+		1F0400960FFB6F4F7E2A9A03 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		21BCD07B2BF31BFF00369840 /* What Day? Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "What Day? Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		21BCD0812BF31BFF00369840 /* What Day? Watch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "What Day? Watch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		21BCD0862BF31BFF00369840 /* What_Day__WatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = What_Day__WatchApp.swift; sourceTree = "<group>"; };
 		21BCD0882BF31BFF00369840 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		21BCD08A2BF31C0000369840 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		21BCD08D2BF31C0000369840 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		7111D723C7294DFA967ECBD1 /* What Day? Watch Watch App.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = "What Day? Watch Watch App.entitlements"; sourceTree = "<group>"; };
+		78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedModel.swift; sourceTree = "<group>"; };
+		9B525E5FC064BD1D1BDA06C1 /* What Day? Complication.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "What Day? Complication.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0444D5A39B865707E009B7D /* WhatDayComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WhatDayComplication.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		21BCD07E2BF31BFF00369840 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13A1BFBAF5D35D2E0140BCB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -62,6 +97,7 @@
 			isa = PBXGroup;
 			children = (
 				21BCD0852BF31BFF00369840 /* What Day? Watch Watch App */,
+				CA79F666B226B3C0BDE6E3F8 /* What Day? Complication */,
 				21BCD07C2BF31BFF00369840 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -71,6 +107,7 @@
 			children = (
 				21BCD07B2BF31BFF00369840 /* What Day? Watch.app */,
 				21BCD0812BF31BFF00369840 /* What Day? Watch Watch App.app */,
+				9B525E5FC064BD1D1BDA06C1 /* What Day? Complication.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -82,6 +119,8 @@
 				21BCD0882BF31BFF00369840 /* ContentView.swift */,
 				21BCD08A2BF31C0000369840 /* Assets.xcassets */,
 				21BCD08C2BF31C0000369840 /* Preview Content */,
+				78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */,
+				7111D723C7294DFA967ECBD1 /* What Day? Watch Watch App.entitlements */,
 			);
 			path = "What Day? Watch Watch App";
 			sourceTree = "<group>";
@@ -92,6 +131,17 @@
 				21BCD08D2BF31C0000369840 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		CA79F666B226B3C0BDE6E3F8 /* What Day? Complication */ = {
+			isa = PBXGroup;
+			children = (
+				E0444D5A39B865707E009B7D /* WhatDayComplication.swift */,
+				1F0400960FFB6F4F7E2A9A03 /* Info.plist */,
+				1EAE26F2620F8F6A2ACCC9B5 /* What Day? Complication.entitlements */,
+			);
+			name = "What Day? Complication";
+			path = "What Day? Complication";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -121,15 +171,34 @@
 				21BCD07D2BF31BFF00369840 /* Sources */,
 				21BCD07E2BF31BFF00369840 /* Frameworks */,
 				21BCD07F2BF31BFF00369840 /* Resources */,
+				2960C44C3D57E3C83B2E9549 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				631C9A455116A9DA368E991C /* PBXTargetDependency */,
 			);
 			name = "What Day? Watch Watch App";
 			productName = "What Day? Watch Watch App";
 			productReference = 21BCD0812BF31BFF00369840 /* What Day? Watch Watch App.app */;
 			productType = "com.apple.product-type.application";
+		};
+		D9B6F04680467E361CDD59D5 /* What Day? Complication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38615C29B4062DD9B7C8F6BA /* Build configuration list for PBXNativeTarget "What Day? Complication" */;
+			buildPhases = (
+				D21C85A46A18B9762AAC6294 /* Sources */,
+				B13A1BFBAF5D35D2E0140BCB /* Frameworks */,
+				1FD72C9EC18CABC63D113BB3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "What Day? Complication";
+			productName = "What Day? Complication";
+			productReference = 9B525E5FC064BD1D1BDA06C1 /* What Day? Complication.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -146,6 +215,9 @@
 					};
 					21BCD0802BF31BFF00369840 = {
 						CreatedOnToolsVersion = 15.3;
+					};
+					D9B6F04680467E361CDD59D5 = {
+						CreatedOnToolsVersion = 26.4;
 					};
 				};
 			};
@@ -164,11 +236,19 @@
 			targets = (
 				21BCD07A2BF31BFF00369840 /* What Day? Watch */,
 				21BCD0802BF31BFF00369840 /* What Day? Watch Watch App */,
+				D9B6F04680467E361CDD59D5 /* What Day? Complication */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		1FD72C9EC18CABC63D113BB3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		21BCD0792BF31BFF00369840 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -194,6 +274,16 @@
 			files = (
 				21BCD0892BF31BFF00369840 /* ContentView.swift in Sources */,
 				21BCD0872BF31BFF00369840 /* What_Day__WatchApp.swift in Sources */,
+				AFC9D2BDA24334EE2FC54237 /* SharedModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D21C85A46A18B9762AAC6294 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15445010A9210A0518C3D015 /* WhatDayComplication.swift in Sources */,
+				3BFF0CF11CB083561C8FFB04 /* SharedModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -204,6 +294,12 @@
 			isa = PBXTargetDependency;
 			target = 21BCD0802BF31BFF00369840 /* What Day? Watch Watch App */;
 			targetProxy = 21BCD0832BF31BFF00369840 /* PBXContainerItemProxy */;
+		};
+		631C9A455116A9DA368E991C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "What Day? Complication";
+			target = D9B6F04680467E361CDD59D5 /* What Day? Complication */;
+			targetProxy = 74176619D8A1BA0507DED27F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -327,6 +423,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "What Day? Watch Watch App/What Day? Watch Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
 				DEVELOPMENT_ASSET_PATHS = "\"What Day? Watch Watch App/Preview Content\"";
@@ -357,6 +454,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "What Day? Watch Watch App/What Day? Watch Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
 				DEVELOPMENT_ASSET_PATHS = "\"What Day? Watch Watch App/Preview Content\"";
@@ -416,6 +514,63 @@
 			};
 			name = Release;
 		};
+		9B985F61256ED55FE236C172 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "What Day? Complication/What Day? Complication.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.2;
+				DEVELOPMENT_TEAM = L295MT4VTH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "What Day? Complication/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "What Day?";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch.watchkitapp.complication";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		E95FA33684BDCBE501815132 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "What Day? Complication/What Day? Complication.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.2;
+				DEVELOPMENT_TEAM = L295MT4VTH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "What Day? Complication/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "What Day?";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch.watchkitapp.complication";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -442,6 +597,15 @@
 			buildConfigurations = (
 				21BCD0962BF31C0000369840 /* Debug */,
 				21BCD0972BF31C0000369840 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		38615C29B4062DD9B7C8F6BA /* Build configuration list for PBXNativeTarget "What Day? Complication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B985F61256ED55FE236C172 /* Release */,
+				E95FA33684BDCBE501815132 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
