@@ -515,9 +515,22 @@ struct SettingsView: View {
                     .font(.footnote)
                 Text("Tap the bookmark to save dates like a flight or a birthday and see how many days are left. Tap a saved date to open it.")
                     .font(.footnote)
-                Text("On watchOS 10 or later, add What Day? to your watch face or Smart Stack to see the countdown to your next saved date.")
-                    .font(.footnote)
                 Text("Ask Siri: \"Countdown in What Day? Watch\", \"Find a day in What Day? Watch\" or \"Count days ahead in What Day? Watch\". These are also in the Shortcuts app.")
+                    .font(.footnote)
+            }
+
+            Section(header: Text("Watch face"), footer: Text("Needs watchOS 10 or later.")) {
+                Text("Show the days left to your next saved date on your watch face. With nothing saved, it shows today's day.")
+                    .font(.footnote)
+                Text("1. Save a date with the bookmark button.")
+                    .font(.footnote)
+                Text("2. Touch and hold the watch face, then tap Edit.")
+                    .font(.footnote)
+                Text("3. Swipe to the complications, tap a spot and choose What Day? Watch.")
+                    .font(.footnote)
+                Text("Smart Stack: turn the Digital Crown up, tap Edit, tap + and choose What Day? Watch.")
+                    .font(.footnote)
+                Text("Tap it on your watch face to open the app on that date.")
                     .font(.footnote)
             }
 
