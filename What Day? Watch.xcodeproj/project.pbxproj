@@ -143,7 +143,6 @@
 				1F0400960FFB6F4F7E2A9A03 /* Info.plist */,
 				1EAE26F2620F8F6A2ACCC9B5 /* What Day? Complication.entitlements */,
 			);
-			name = "What Day? Complication";
 			path = "What Day? Complication";
 			sourceTree = "<group>";
 		};
@@ -211,7 +210,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1530;
-				LastUpgradeCheck = 1530;
+				LastUpgradeCheck = 2640;
 				TargetAttributes = {
 					21BCD07A2BF31BFF00369840 = {
 						CreatedOnToolsVersion = 15.3;
@@ -342,7 +341,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = L295MT4VTH;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -364,6 +365,7 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -403,7 +405,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = L295MT4VTH;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -418,6 +422,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -431,7 +436,6 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
 				DEVELOPMENT_ASSET_PATHS = "\"What Day? Watch Watch App/Preview Content\"";
-				DEVELOPMENT_TEAM = L295MT4VTH;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "What Day? Watch";
@@ -462,7 +466,6 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
 				DEVELOPMENT_ASSET_PATHS = "\"What Day? Watch Watch App/Preview Content\"";
-				DEVELOPMENT_TEAM = L295MT4VTH;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "What Day? Watch";
@@ -488,10 +491,8 @@
 		21BCD0962BF31C0000369840 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
-				DEVELOPMENT_TEAM = L295MT4VTH;
 				INFOPLIST_KEY_CFBundleDisplayName = "What Day? Watch";
 				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch";
@@ -504,10 +505,8 @@
 		21BCD0972BF31C0000369840 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
-				DEVELOPMENT_TEAM = L295MT4VTH;
 				INFOPLIST_KEY_CFBundleDisplayName = "What Day? Watch";
 				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch";
@@ -524,7 +523,6 @@
 				CODE_SIGN_ENTITLEMENTS = "What Day? Complication/What Day? Complication.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
-				DEVELOPMENT_TEAM = L295MT4VTH;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "What Day? Complication/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "What Day?";
@@ -535,7 +533,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.2;
-				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch.watchkitapp.complication";
+				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch.watchkitapp.WhatDayWidget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -553,7 +551,6 @@
 				CODE_SIGN_ENTITLEMENTS = "What Day? Complication/What Day? Complication.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1.2;
-				DEVELOPMENT_TEAM = L295MT4VTH;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "What Day? Complication/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "What Day?";
@@ -564,7 +561,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.2;
-				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch.watchkitapp.complication";
+				PRODUCT_BUNDLE_IDENTIFIER = "PieterNatanael.What-Day--Watch.watchkitapp.WhatDayWidget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
