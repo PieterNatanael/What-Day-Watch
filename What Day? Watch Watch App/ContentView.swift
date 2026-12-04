@@ -517,6 +517,8 @@ struct SettingsView: View {
                     .font(.footnote)
                 Text("On watchOS 10 or later, add What Day? to your watch face or Smart Stack to see the countdown to your next saved date.")
                     .font(.footnote)
+                Text("Ask Siri: \"Countdown in What Day? Watch\", \"Find a day in What Day? Watch\" or \"Count days ahead in What Day? Watch\". These are also in the Shortcuts app.")
+                    .font(.footnote)
             }
 
             Section(header: Text("About")) {

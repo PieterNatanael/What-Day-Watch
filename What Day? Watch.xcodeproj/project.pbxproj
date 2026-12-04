@@ -13,6 +13,7 @@
 		21BCD0892BF31BFF00369840 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BCD0882BF31BFF00369840 /* ContentView.swift */; };
 		21BCD08B2BF31C0000369840 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21BCD08A2BF31C0000369840 /* Assets.xcassets */; };
 		21BCD08E2BF31C0000369840 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21BCD08D2BF31C0000369840 /* Preview Assets.xcassets */; };
+		3604BAD3042A3CBF26CE90E5 /* SiriShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 320677F5F28FFAD127BA41E0 /* SiriShortcuts.swift */; };
 		3BFF0CF11CB083561C8FFB04 /* SharedModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */; };
 		539C4C996E19DA74B7752FFD /* What Day? Complication.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9B525E5FC064BD1D1BDA06C1 /* What Day? Complication.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		AFC9D2BDA24334EE2FC54237 /* SharedModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */; };
@@ -69,6 +70,7 @@
 		21BCD0882BF31BFF00369840 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		21BCD08A2BF31C0000369840 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		21BCD08D2BF31C0000369840 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		320677F5F28FFAD127BA41E0 /* SiriShortcuts.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SiriShortcuts.swift; sourceTree = "<group>"; };
 		7111D723C7294DFA967ECBD1 /* What Day? Watch Watch App.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = "What Day? Watch Watch App.entitlements"; sourceTree = "<group>"; };
 		78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedModel.swift; sourceTree = "<group>"; };
 		9B525E5FC064BD1D1BDA06C1 /* What Day? Complication.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "What Day? Complication.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -121,6 +123,7 @@
 				21BCD08C2BF31C0000369840 /* Preview Content */,
 				78C3C6C30C2EAB62A2C4AC01 /* SharedModel.swift */,
 				7111D723C7294DFA967ECBD1 /* What Day? Watch Watch App.entitlements */,
+				320677F5F28FFAD127BA41E0 /* SiriShortcuts.swift */,
 			);
 			path = "What Day? Watch Watch App";
 			sourceTree = "<group>";
@@ -275,6 +278,7 @@
 				21BCD0892BF31BFF00369840 /* ContentView.swift in Sources */,
 				21BCD0872BF31BFF00369840 /* What_Day__WatchApp.swift in Sources */,
 				AFC9D2BDA24334EE2FC54237 /* SharedModel.swift in Sources */,
+				3604BAD3042A3CBF26CE90E5 /* SiriShortcuts.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

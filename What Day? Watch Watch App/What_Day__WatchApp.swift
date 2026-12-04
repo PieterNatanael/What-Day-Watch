@@ -6,9 +6,8 @@
 //
 
 import SwiftUI
-#if canImport(WidgetKit)
+import AppIntents
 import WidgetKit
-#endif
 
 @main
 struct What_Day__Watch_Watch_AppApp: App {
@@ -22,17 +21,18 @@ struct What_Day__Watch_Watch_AppApp: App {
         WindowGroup {
             ContentView()
         }
-        // When the app is put away, refresh the complication with any new saved dates or theme
+        // When the app is put away, refresh the complication and Siri with any new saved dates or theme
         .onChange(of: scenePhase) { phase in
-            if phase != .active { reloadComplications() }
+            if phase != .active { refreshComplicationAndSiri() }
         }
     }
 
-    private func reloadComplications() {
-        #if canImport(WidgetKit)
+    private func refreshComplicationAndSiri() {
         if #available(watchOS 9.0, *) {
             WidgetCenter.shared.reloadAllTimelines()
         }
-        #endif
+        if #available(watchOS 10.0, *) {
+            WhatDayShortcuts.updateAppShortcutParameters()
+        }
     }
 }
